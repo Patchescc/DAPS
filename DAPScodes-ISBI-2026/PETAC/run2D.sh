@@ -1,0 +1,3 @@
+accelerate launch --main_process_port 29512 main_2D_guided.py --batch_size 4 --num_epochs 200 --lr 1e-4 --root_dir /raid5/huangc/codes/PTCTdataset/HN-dataset-20260418 --folder_name 20260126-DAPS-AC --resume_training False
+
+accelerate launch --main_process_port 29513 main_2D_guided_test.py --batch_size 4 --num_epochs 1 --lr 1e-4 --root_dir /raid5/huangc/codes/PTCTdataset/HN-testset/DAPS --folder_name 20260126-DAPS-AC --resume_training False --dataset DAPS-ACRIN_pred_latest
