@@ -304,30 +304,30 @@ class TimeAwareUNet_DualControl(nn.Module):
         super(TimeAwareUNet_DualControl, self).__init__()
         params = {
             'in_chns': in_channels,
-            'feature_chns': [128, 128, 256, 256, 512, 512],
-            'dropout': [0.1, 0.1, 0.2, 0.2, 0.5, 0.5],
-            # 'feature_chns': [64, 64, 128, 256, 512],
-            # 'dropout': [0.05, 0.1, 0.2, 0.3, 0.5],
+            # 'feature_chns': [128, 128, 256, 256, 512, 512],
+            # 'dropout': [0.1, 0.1, 0.2, 0.2, 0.5, 0.5],
+            'feature_chns': [64, 64, 128, 256, 512],
+            'dropout': [0.05, 0.1, 0.2, 0.3, 0.5],
             'class_num': class_num,
             'bilinear': True,
             'acti_func': 'silu'
         }
         params_control1 = {
             'in_chns': in_cond1,
-            'feature_chns': [128, 128, 256, 256, 512, 512],
-            'dropout': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
-            # 'feature_chns': [64, 64, 128, 256, 512],
-            # 'dropout': [0.0, 0.0, 0.0, 0.0, 0.0],
+            # 'feature_chns': [128, 128, 256, 256, 512, 512],
+            # 'dropout': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+            'feature_chns': [64, 64, 128, 256, 512],
+            'dropout': [0.0, 0.0, 0.0, 0.0, 0.0],
             'class_num': class_num,
             'bilinear': True,
             'acti_func': 'silu'}
 
         params_control2 = {
             'in_chns': in_cond2,
-            'feature_chns': [128, 128, 256, 256, 512, 512],
-            'dropout': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
-            # 'feature_chns': [64, 64, 128, 256, 512],
-            # 'dropout': [0.0, 0.0, 0.0, 0.0, 0.0],
+            # 'feature_chns': [128, 128, 256, 256, 512, 512],
+            # 'dropout': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+            'feature_chns': [64, 64, 128, 256, 512],
+            'dropout': [0.0, 0.0, 0.0, 0.0, 0.0],
             'class_num': class_num,
             'bilinear': True,
             'acti_func': 'silu'}
